@@ -267,12 +267,12 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 @media(max-width:600px){.stickies{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stk{width:50px;height:50px}}
 @media(prefers-reduced-motion:reduce){.stk{animation:none}}
 
-.lived{position:relative;background:var(--coral);color:#F6EFE6;border-radius:18px;padding:clamp(22px,3vw,32px);margin:22px 0 10px;box-shadow:0 30px 60px -40px rgb(42 21 23 / .7)}
-.lived h3{font-size:clamp(26px,3vw,34px);color:#F6EFE6;margin-bottom:12px}
+.lived{position:relative;background:var(--coral);color:#F6EFE6;border-radius:18px;padding:clamp(18px,2.4vw,26px);margin:22px 0 10px;box-shadow:0 30px 60px -40px rgb(42 21 23 / .7)}
+.lived h3{font-size:clamp(22px,2.4vw,28px);color:#F6EFE6;margin-bottom:8px}
 .lived h3 em{font-family:var(--display);font-style:italic;font-weight:500;color:#EED9A6;font-size:1.12em}
-.lived p{color:#F1E3DE;font-size:17px;max-width:60ch}
-.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.roles button{border:0;border-radius:99px;padding:9px 14px;font:600 14px Inter,sans-serif;color:#2A1517;min-height:40px;transition:translate .2s,rotate .2s}
+.lived p{color:#F1E3DE;font-size:15px;max-width:64ch}
+.roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.roles button{border:0;border-radius:99px;padding:5px 11px;font:600 12.5px Inter,sans-serif;color:#2A1517;min-height:30px;transition:translate .2s,rotate .2s}
 .roles button:hover{translate:0 -2px;rotate:-2deg}
 .roles button:nth-child(5n+1){background:#E9C9C4}.roles button:nth-child(5n+2){background:#EED9A6}.roles button:nth-child(5n+3){background:#C9CFB6}.roles button:nth-child(5n+4){background:#D6CBDD}.roles button:nth-child(5n){background:#CFDDE3}
 .lived .stk{top:-18px;right:-10px}
@@ -306,6 +306,9 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 .why h3 em{font-family:var(--display);font-style:italic;font-weight:500;color:#6B1E2B;font-size:1.12em}
 .why h4{margin:0 0 6px;font:700 20px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;color:#6B1E2B}
 .why p{margin:0;color:#4a3a38;font-size:16px}
+.why .north{display:flex;flex-direction:column}
+.why .roots{display:block;width:100%;flex:1 1 0;min-height:96px;max-height:150px;margin:14px 0 0}
+@media(max-width:760px){.why .roots{display:none}}
 .sw{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
 .sw span{width:38px;height:38px;border-radius:10px;border:1px solid rgb(42 21 23 / .12);position:relative;cursor:default}
 .sw span:hover::after{content:attr(data-n);position:absolute;left:50%;bottom:calc(100% + 6px);translate:-50% 0;background:#2A1517;color:#F6EFE6;font:600 13px Inter,sans-serif;padding:4px 8px;border-radius:8px;white-space:nowrap}
@@ -617,7 +620,26 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
     <div class="why">
       <svg class="stk" aria-hidden="true"><use href="#s-bloom"/></svg>
       <h3>Why North Bloom <em>Collective</em></h3>
-      <div><h4>North</h4><p>I grew up on the north side of Metro Manila. Every bloom starts with its roots, and North is mine. It keeps where I come from in everything I build, no matter how far it grows.</p></div>
+      <div class="north"><h4>North</h4><p>I grew up on the north side of Metro Manila. Every bloom starts with its roots, and North is mine. It keeps where I come from in everything I build, no matter how far it grows.</p>
+        <svg class="roots" viewBox="0 0 320 150" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Sketch of a sprout with roots under a compass pointing north">
+          <g fill="none" stroke="#2A1517" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M24 86 c30 -5 60 4 92 0 s64 -6 96 -1 s54 4 84 0" stroke-dasharray="1 7" stroke-width="2.6"/>
+            <path d="M120 86 C121 70 119 56 121 40"/>
+            <path d="M121 58 C104 58 94 48 92 36 C106 36 118 44 121 58 Z" fill="#C9CFB6"/>
+            <path d="M121 50 C136 48 146 38 148 26 C134 27 123 36 121 50 Z" fill="#C9CFB6"/>
+            <circle cx="121" cy="32" r="8" fill="#E9C9C4"/><circle cx="121" cy="32" r="3" fill="#6B1E2B"/>
+            <path d="M120 86 C118 100 112 110 100 120 C94 125 86 128 78 134"/>
+            <path d="M120 86 C122 102 130 112 144 120 C152 124 160 128 170 136"/>
+            <path d="M120 86 C120 104 121 120 119 140"/>
+            <path d="M106 114 C98 112 92 106 88 100 M138 116 C146 112 150 106 154 100 M119 124 C112 128 108 134 106 142 M152 126 C160 122 166 122 174 124"/>
+            <circle cx="244" cy="44" r="26" fill="#FFFDF6"/>
+            <path d="M244 24 L251 44 L244 64 L237 44 Z" fill="#EED9A6"/>
+            <path d="M244 24 L251 44 L237 44 Z" fill="#6B1E2B"/>
+            <path d="M216 44 h-6 M278 44 h-6 M244 72 v-4"/>
+          </g>
+          <text x="244" y="14" text-anchor="middle" font-family="Cormorant Garamond, serif" font-style="italic" font-size="20" fill="#6B1E2B">N</text>
+          <text x="196" y="122" font-family="Cormorant Garamond, serif" font-style="italic" font-size="22" fill="#6E5A57">roots first.</text>
+        </svg></div>
       <div><h4>Bloom</h4><p>I only realized how much I love flowers when a date asked if I'd like to receive them. My quick answer: yes, and I'd rather get them now, while I'm alive to enjoy them, than at my funeral. Smooth? Maybe not. True? Completely. A bloom is growth you can see, and that is what I want for every brand and every person I work with, from companies to personal brands.</p></div>
       <div><h4>Collective</h4><p>A collective is a garden. No single flower makes it; people tend it together, each with a role, toward a common goal. Some plant, some water, some pull the weeds, and everyone shares the harvest when it comes. That is the spirit I want North Bloom to carry, and an open invitation to clients, creators and partners to grow something meaningful with us.</p></div>
       <div><h4>The colors</h4><p>Burgundy and maroon are my personality: warm, but also fiery and feisty. The brown tones come from my love of coffee.</p>
