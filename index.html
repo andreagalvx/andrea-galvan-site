@@ -225,6 +225,12 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 .mail{font:700 clamp(20px,3vw,28px)/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
 .quote,#type{font-size:19px}
 .card b{font-size:21px}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
+.card{min-height:0;padding:14px 16px;gap:3px;border-radius:12px}
+.card b{font-size:16.5px!important;line-height:1.25;letter-spacing:-.02em;display:flex;align-items:baseline;gap:8px}
+.card .cat{flex:none;width:9px;height:9px;padding:0!important;border-radius:50%;translate:0 -1px}
+.card small{margin-top:0;font-size:13px;line-height:1.4;padding-left:17px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .cmd kbd{font-family:Inter,sans-serif}
 
 /* scrapbook: taped polaroids, paper notes, stamps and stickers in the Growth Journey */
@@ -784,7 +790,7 @@ const work=[
 const labels={personal:"Personal brands",ugc:"UGC & Reels",strategy:"Strategy",creators:"Creator campaigns",editorial:"Editorial",clients:"Current client"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cards=document.getElementById("cards");
-cards.innerHTML=work.map((w,i)=>`<button class="card" data-f="${w.f}" data-i="${i}"><span class="cat">${esc(labels[w.f])}</span><b>${esc(w.n)}</b><small>${esc(w.r)}</small></button>`).join("");
+cards.innerHTML=work.map((w,i)=>`<button class="card" data-f="${w.f}" data-i="${i}" title="${esc(labels[w.f])}"><b><span class="cat" aria-hidden="true"></span>${esc(w.n)}</b><small><span class="vh">${esc(labels[w.f])}: </span>${esc(w.r)}</small></button>`).join("");
 const dlg=document.getElementById("dlg"),dbody=document.getElementById("dbody");
 cards.addEventListener("click",e=>{const b=e.target.closest(".card");if(!b)return;const w=work[b.dataset.i];
 dbody.innerHTML=`<span class="cat" style="color:var(--coral);font-weight:600">${esc(labels[w.f])}</span><h3 id="dt">${esc(w.n)}</h3><p><b>${esc(w.r)}</b></p>`+(w.s?`<div class="stats">${w.s.map(x=>`<div class="stat"><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("")}</div>`:"")+`<p>${esc(w.d)}</p>`;dlg.showModal()});
