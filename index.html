@@ -284,10 +284,11 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 .lived .stk{top:-18px;right:-10px}
 
 .proof{background:var(--card);border-block:1px solid var(--line)}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:22px 0 30px}
-.fig2{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px}
-.fig2 b{display:block;font:700 clamp(32px,4vw,44px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;color:var(--coral);margin-bottom:8px}
-.fig2 span{font-size:15px;color:var(--soft)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0 30px}
+@media(max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fig2{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.fig2 b{display:block;font:700 clamp(26px,2.8vw,34px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;color:var(--coral);margin-bottom:8px}
+.fig2 span{display:block;font-size:14px;line-height:1.45;color:var(--soft)}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
 .how div{padding:18px;border-radius:16px}
 .how div:nth-child(1){background:var(--blush)}.how div:nth-child(2){background:var(--butter)}.how div:nth-child(3){background:var(--sage)}.how div:nth-child(4){background:var(--lilac)}
@@ -681,11 +682,10 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
     <h2>Proof in <em class="acc">bloom</em></h2>
     <p style="color:var(--soft);margin-top:10px">The receipts, because you shouldn't have to just take my word for it.</p>
     <div class="figs">
-      <div class="fig2"><b>4 years</b><span>in digital marketing, brand side first, then independent</span></div>
-      <div class="fig2"><b id="nBrands3">19</b><span>brands and clients worked with, from Dove Philippines to iBloom</span></div>
-      <div class="fig2"><b>PH, US, AU</b><span>clients across three countries, managed remotely</span></div>
-      <div class="fig2"><b>10.1M</b><span>views for Kai Inan Food Town, with 3.7M reach and 165K engagements</span></div>
-      <div class="fig2"><b>DTI</b><span>registered business: Northbloom Digital Marketing Services</span></div>
+      <div class="fig2"><b>4 years</b><span>in digital marketing, from agency to brand side to my own venture</span></div>
+      <div class="fig2"><b id="nBrands3">19</b><span>brands I've worked with, from Dove Philippines to iBloom</span></div>
+      <div class="fig2"><b>3 countries</b><span>of clients in the Philippines, the US and Australia, all managed remotely</span></div>
+      <div class="fig2"><b>10.1M</b><span>views for Kai Inan Food Town, plus 3.7M reach and 165K engagements</span></div>
     </div>
     <h3 style="margin-bottom:4px">Platforms I work <em class="acc">across</em></h3>
     <p style="color:var(--soft)">From the very first post all the way to checkout.</p>
