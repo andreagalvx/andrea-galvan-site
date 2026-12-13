@@ -298,10 +298,26 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 .fig2{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .fig2 b{display:block;font:700 clamp(26px,2.8vw,34px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;color:var(--coral);margin-bottom:8px}
 .fig2 span{display:block;font-size:14px;line-height:1.45;color:var(--soft)}
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
-.how div{padding:18px;border-radius:16px}
-.how div:nth-child(1){background:var(--blush)}.how div:nth-child(2){background:var(--butter)}.how div:nth-child(3){background:var(--sage)}.how div:nth-child(4){background:var(--lilac)}
-.how h3{font-size:19px;margin-bottom:6px}.how p{margin:0;font-size:15.5px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;align-items:stretch}
+.hw{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px;cursor:pointer;overflow:hidden;transition:border-color .25s,box-shadow .25s,transform .25s}
+.hw::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--coral);transition:width .4s ease}
+.hb{all:unset;display:block;width:100%;cursor:pointer;color:var(--ink)}.hb:focus-visible{outline:2px solid var(--coral);outline-offset:6px;border-radius:6px}
+.hw:hover{border-color:#D9C9C6;transform:translateY(-2px);box-shadow:0 18px 40px -28px rgb(42 21 23 / .45)}
+.hw.open{border-color:var(--coral);box-shadow:0 18px 40px -28px rgb(107 30 43 / .5)}
+.hw.open::before{width:100%}
+.hw .hn{display:flex;justify-content:space-between;align-items:center;font:italic 500 26px/1 var(--display);color:var(--coral);margin-bottom:12px}
+.hw .pl{width:28px;height:28px;border-radius:99px;border:1px solid var(--line);display:grid;place-items:center;font:400 18px/1 var(--head);color:var(--coral);transition:transform .3s,background .3s,color .3s}
+.hw.open .pl{transform:rotate(45deg);background:var(--coral);color:#fff;border-color:var(--coral)}
+.hw .ht{display:block;font:600 19px/1.25 var(--head);letter-spacing:-.02em;margin:0 0 6px}
+.hw .hd{display:block;margin:0;font-size:15.5px;color:var(--soft)}
+.hw .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.hw.open .more{grid-template-rows:1fr}
+.hw .more>div{overflow:hidden}
+.hw .more small{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font:600 11px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+.hw ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px}
+.hw li{position:relative;padding-left:16px;margin:6px 0}
+.hw li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:99px;background:var(--coral);opacity:.7}
+@media (prefers-reduced-motion:reduce){.hw,.hw::before,.hw .pl,.hw .more{transition:none}}
 .paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:22px 0 8px}
 .path{border:1px solid rgb(246 239 230 / .35);border-radius:16px;padding:18px;color:#F6EFE6;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:background .2s,translate .2s}
 .path:hover{background:rgb(246 239 230 / .1);translate:0 -3px}
@@ -713,11 +729,11 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
       <div class="pc"><span class="k2">When a brand needed a home online</span><p class="prob">A brand new wellness brand had no stores and no website yet.</p><span class="arr">What I did</span><p class="sol">Designed and built iBloom's website and opened its stores on Shopee, Lazada, TikTok Shop and Shopify.</p><span class="tg2" style="background:var(--sky)">Tech</span></div>
     </div>
     <h3 style="margin-bottom:12px">How I work</h3>
-    <div class="how">
-      <div><h3>Clear scope first</h3><p>We put everything in writing before we start, including exactly what you get each month. No guessing games.</p></div>
-      <div><h3>Updates you can count on</h3><p>You'll always know where things stand. No chasing me for a status report.</p></div>
-      <div><h3>Accurate brand claims</h3><p>I only publish product facts and claims your brand has approved. Your reputation is safe with me.</p></div>
-      <div><h3>Confidential by default</h3><p>Your information stays between us. I only show work that's already out in the world.</p></div>
+    <div class="how" id="how">
+      <div class="hw"><button class="hb" type="button" aria-expanded="false" aria-controls="how1"><span class="hn">01<span class="pl" aria-hidden="true">+</span></span><span class="ht">Clear scope first</span><span class="hd">Before we start, we agree in writing on what each month includes, so we both know what to expect.</span></button><div class="more" id="how1"><div><small>In practice</small><ul><li>Deliverables, timelines and revision rounds spelled out</li><li>A shared plan or calendar you can check anytime</li><li>If priorities change, we update the scope together first</li></ul></div></div></div>
+      <div class="hw"><button class="hb" type="button" aria-expanded="false" aria-controls="how2"><span class="hn">02<span class="pl" aria-hidden="true">+</span></span><span class="ht">Regular, honest updates</span><span class="hd">We set how often you'll hear from me at the start, and I keep to it.</span></button><div class="more" id="how2"><div><small>In practice</small><ul><li>Progress shared on the rhythm we agree on</li><li>Reports with the numbers, the wins and what didn't work</li><li>I flag delays or blockers early instead of going quiet</li></ul></div></div></div>
+      <div class="hw"><button class="hb" type="button" aria-expanded="false" aria-controls="how3"><span class="hn">03<span class="pl" aria-hidden="true">+</span></span><span class="ht">Brand-approved claims</span><span class="hd">I only publish product facts and claims your brand has approved.</span></button><div class="more" id="how3"><div><small>In practice</small><ul><li>Copy checked against your brand guidelines</li><li>Claims I can't verify go back to you before anything goes live</li><li>Your approval comes before posting</li></ul></div></div></div>
+      <div class="hw"><button class="hb" type="button" aria-expanded="false" aria-controls="how4"><span class="hn">04<span class="pl" aria-hidden="true">+</span></span><span class="ht">Confidential by default</span><span class="hd">What you share with me stays private.</span></button><div class="more" id="how4"><div><small>In practice</small><ul><li>Your files, numbers and plans are never shared</li><li>My portfolio only shows work that's already public</li><li>If I'm unsure, I ask before featuring anything</li></ul></div></div></div>
     </div>
   </div>
 </section>
@@ -883,6 +899,8 @@ res.addEventListener("click",e=>{const b=e.target.closest("button");if(b)pick(+b
 pal.addEventListener("click",e=>{if(e.target===pal)pal.close()});
 document.addEventListener("keydown",e=>{const typing=/INPUT|TEXTAREA/.test(document.activeElement.tagName);if(!typing&&!document.querySelector("dialog[open]")&&(e.key==="/"||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"))){e.preventDefault();openPal()}});
 }
+
+{const how=document.getElementById("how");if(how)how.addEventListener("click",e=>{const c=e.target.closest(".hw");if(!c)return;if(e.target.closest(".more")&&!e.target.closest(".hb"))return;const open=c.classList.contains("open");how.querySelectorAll(".hw").forEach(x=>{x.classList.remove("open");x.querySelector(".hb").setAttribute("aria-expanded","false")});if(!open){c.classList.add("open");c.querySelector(".hb").setAttribute("aria-expanded","true")}})}
 </script>
 </body>
 </html>
