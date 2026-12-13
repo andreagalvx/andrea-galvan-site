@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://andreagalvan.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Andrea Galvan">
-<meta name="theme-color" content="#F7F4E9">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Andrea Galvan">
 <meta property="og:title" content="Andrea Galvan, Creative Tech Founder">
@@ -37,7 +37,7 @@
    COLOUR NBC cream, ink, wine lead, deep wine bands, butter and blush accents
    TYPE   Inter Tight headings, Cormorant italic accent words, Inter body and labels
    LAYOUT title and studio app left/right, bento right; story as a changelog with a sticky version rail */
-:root{color-scheme:light;--bg:#F7F4E9;--ink:#2A1517;--soft:#6E5A57;--line:#E6DFCD;--card:#FCFAF3;--tint:#F0DAD6;
+:root{color-scheme:light;--bg:#FFFFFF;--ink:#2A1517;--soft:#6E5A57;--line:#ECE5E1;--card:#FAF7F5;--tint:#F0DAD6;
 --coral:#6B1E2B;--spark:#EED9A6;--lemon:#F0DAD6;--film:#4A121D;--butter:#EED9A6;--blush:#E9C9C4;--sage:#C9CFB6;--lilac:#D6CBDD;
 --display:"Cormorant Garamond",Georgia,serif;--head:"Inter Tight",Inter,system-ui,sans-serif}
 em.acc{font-family:var(--display);font-style:italic;font-weight:500;letter-spacing:-.01em;color:var(--coral)}
@@ -231,11 +231,10 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px}
 .card.tile{aspect-ratio:3/2;align-items:center;justify-content:center;text-align:center;padding:14px;gap:4px}
-.card.tile img{max-width:72%;max-height:46%;object-fit:contain;filter:grayscale(1) contrast(1.1);opacity:.72;transition:filter .25s,opacity .25s}
+.card.tile img{max-width:72%;max-height:46%;object-fit:contain;transition:transform .3s ease}
 .card.tile img.tall{max-height:80%}
 .card.tile img.mid{max-height:62%}
-.card.tile img.pale{filter:grayscale(1) brightness(.55) contrast(1.6)}
-.card.tile:hover img,.card.tile:focus-visible img{filter:none;opacity:1}
+.card.tile:hover img,.card.tile:focus-visible img{transform:scale(1.05)}
 .card .wm{font:italic 500 21px/1.15 var(--display);color:#6E5A57;letter-spacing:0;transition:color .2s}
 .card.tile:hover .wm{color:var(--coral)}
 .card.person .ini{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#F2D3BE;font:700 14px Inter,sans-serif;color:#2A1517;margin-bottom:4px}
@@ -778,11 +777,11 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
 <script>
 {
 const work=[
-{f:"ugc",n:"Dove Philippines",logo:"img/logos/dove.png",pale:1,r:"UGC creator",d:"UGC for Dove Philippines across body care and the Ferulic+ UV Repair and Glow hair range, shot, edited and posted on my Instagram."},
+{f:"ugc",n:"Dove Philippines",logo:"img/logos/dove.png",r:"UGC creator",d:"UGC for Dove Philippines across body care and the Ferulic+ UV Repair and Glow hair range, shot, edited and posted on my Instagram."},
 {f:"ugc",n:"Palpitate Coffee",logo:"img/logos/palpitate-coffee.png",r:"Paid UGC partnership",d:"Paid partnership content for a Palpitate Coffee branch, from shoot to final edit."},
 {f:"ugc",n:"CHAGEE",logo:"img/logos/chagee.png",tall:1,r:"Reels",d:"Strategy led short form video built to stop the scroll and lift engagement."},
 {f:"ugc",n:"Calle Cafe",logo:"img/logos/calle-cafe.png",tall:1,r:"Reels",d:"Short form content for an F&B brand, planned and shot on site."},
-{f:"ugc",n:"Kala Villas",logo:"img/logos/kala-villas.png",tall:1,pale:1,r:"Reels",d:"Lifestyle Reels that sell the stay before guests arrive."},
+{f:"ugc",n:"Kala Villas",logo:"img/logos/kala-villas.png",tall:1,r:"Reels",d:"Lifestyle Reels that sell the stay before guests arrive."},
 {f:"ugc",n:"Sea Makeup",logo:"img/logos/sea-makeup.png",tall:1,r:"Reels",d:"Beauty Reels made for discovery and saves."},
 {f:"strategy",n:"iBloom",logo:"img/logos/ibloom.png",r:"Creative Director, brand launch, ecommerce and website",d:"Helping a new wellness brand launch from the ground up. I was Creative Director of its brand launch shoot, and I set up its stores across TikTok Shop, Shopee, Lazada and Shopify, plan the monthly content calendar, and concept, shoot and edit its short form videos and carousels. I also make the ad creatives for TikTok and Meta, plan its PR packages, research pricing against competitors, and designed and built the brand website."},
 {f:"strategy",n:"Kai Inan Food Town",logo:"img/logos/kai-inan-food-town.png",r:"Social strategy, content, Meta ads",d:"Took the brand from inconsistent posting and paid reach to organic growth with a Reels first plan, a structured calendar and on site capture. Ads became support, not the main driver.",s:[["10.1M","views"],["3.7M","reach"],["165K","engagement"]]},
