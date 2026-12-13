@@ -232,6 +232,7 @@ em.acc,.brand em,.hello i{font-size:1.12em;letter-spacing:0}
 .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px}
 .card.tile{aspect-ratio:3/2;align-items:center;justify-content:center;text-align:center;padding:14px;gap:4px}
 .card.tile img{max-width:72%;max-height:46%;object-fit:contain;filter:grayscale(1) contrast(1.1);opacity:.72;transition:filter .25s,opacity .25s}
+.card.tile img.pale{filter:grayscale(1) brightness(.55) contrast(1.6)}
 .card.tile:hover img,.card.tile:focus-visible img{filter:none;opacity:1}
 .card .wm{font:italic 500 21px/1.15 var(--display);color:#6E5A57;letter-spacing:0;transition:color .2s}
 .card.tile:hover .wm{color:var(--coral)}
@@ -775,9 +776,9 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
 <script>
 {
 const work=[
-{f:"ugc",n:"Dove Philippines",r:"UGC creator",d:"UGC for Dove Philippines across body care and the Ferulic+ UV Repair and Glow hair range, shot, edited and posted on my Instagram."},
-{f:"ugc",n:"Palpitate Coffee",r:"Paid UGC partnership",d:"Paid partnership content for a Palpitate Coffee branch, from shoot to final edit."},
-{f:"ugc",n:"CHAGEE",r:"Reels",d:"Strategy led short form video built to stop the scroll and lift engagement."},
+{f:"ugc",n:"Dove Philippines",logo:"img/logos/dove.png",pale:1,r:"UGC creator",d:"UGC for Dove Philippines across body care and the Ferulic+ UV Repair and Glow hair range, shot, edited and posted on my Instagram."},
+{f:"ugc",n:"Palpitate Coffee",logo:"img/logos/palpitate-coffee.png",r:"Paid UGC partnership",d:"Paid partnership content for a Palpitate Coffee branch, from shoot to final edit."},
+{f:"ugc",n:"CHAGEE",logo:"img/logos/chagee.png",r:"Reels",d:"Strategy led short form video built to stop the scroll and lift engagement."},
 {f:"ugc",n:"Calle Cafe",r:"Reels",d:"Short form content for an F&B brand, planned and shot on site."},
 {f:"ugc",n:"Kala Villas",r:"Reels",d:"Lifestyle Reels that sell the stay before guests arrive."},
 {f:"ugc",n:"Sea Makeup",r:"Reels",d:"Beauty Reels made for discovery and saves."},
@@ -795,7 +796,7 @@ const cards=document.getElementById("cards");
 const ini=n=>n.split(/\s+/).map(x=>x[0]).slice(0,2).join("");
 cards.innerHTML=work.map((w,i)=>[w,i]).sort((x,y)=>(x[0].f==="personal")-(y[0].f==="personal")).map(([w,i])=>w.f==="personal"
  ?`<button class="card tile person" data-f="${w.f}" data-i="${i}" aria-label="${esc(w.n)}, ${esc(labels[w.f])}: ${esc(w.r)}"><span class="ini" aria-hidden="true">${esc(ini(w.n))}</span><b>${esc(w.n)}</b><small>Personal brand</small></button>`
- :`<button class="card tile" data-f="${w.f}" data-i="${i}" aria-label="${esc(w.n)}, ${esc(labels[w.f])}: ${esc(w.r)}">${w.logo?`<img src="${esc(w.logo)}" alt="" loading="lazy">`:`<span class="wm" aria-hidden="true">${esc(w.n)}</span>`}</button>`).join("");
+ :`<button class="card tile" data-f="${w.f}" data-i="${i}" aria-label="${esc(w.n)}, ${esc(labels[w.f])}: ${esc(w.r)}">${w.logo?`<img src="${esc(w.logo)}"${w.pale?' class="pale"':""} alt="" loading="lazy">`:`<span class="wm" aria-hidden="true">${esc(w.n)}</span>`}</button>`).join("");
 const dlg=document.getElementById("dlg"),dbody=document.getElementById("dbody");
 cards.addEventListener("click",e=>{const b=e.target.closest(".card");if(!b)return;const w=work[b.dataset.i];
 dbody.innerHTML=`<span class="cat" style="color:var(--coral);font-weight:600">${esc(labels[w.f])}</span><h3 id="dt">${esc(w.n)}</h3><p><b>${esc(w.r)}</b></p>`+(w.s?`<div class="stats">${w.s.map(x=>`<div class="stat"><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("")}</div>`:"")+`<p>${esc(w.d)}</p>`;dlg.showModal()});
