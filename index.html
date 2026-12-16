@@ -405,7 +405,7 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
       <li><a href="#work">Work</a></li>
       <li><a href="#proof">Proof in Bloom</a></li>
       <li><a href="#speaking">Speaking</a></li>
-      <li><a href="#volunteer">Volunteer</a></li>
+      <li><a href="#volunteer">Community Work</a></li>
       <li><a class="cta" href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -782,7 +782,7 @@ a.t{text-decoration:none;transition:translate .2s}a.t:hover{translate:0 -2px}
 
 <section class="band" id="volunteer">
   <div class="wrap">
-    <h2>Volunteer <em class="acc">work</em></h2>
+    <h2>Volunteer and community <em class="acc">work</em></h2>
     <p style="color:var(--soft);margin-top:10px;font-size:18px;max-width:74ch">Before the clients and the ventures, there was this. I started out in communications for a youth organization, and it led me to young farmers from Nueva Ecija all the way to Davao de Oro.</p>
     <div class="vol">
       <div class="volp">
@@ -937,7 +937,7 @@ document.getElementById("nBrands3").textContent=work.length;
 const items=[...chs.map(c=>({t:c.querySelector("h3").textContent,k:c.querySelector(".when").textContent,go:()=>c.scrollIntoView({block:"start"})})),
 ...[...document.querySelectorAll('.roles button')].map(b=>({t:b.textContent,k:'Role I have lived',go:()=>b.click()})),
 ...work.map((w,i)=>({t:w.n,k:labels[w.f],go:()=>cards.querySelector(`[data-i="${i}"]`).click()})),
-...[["Growth journey","journey"],["What I'm building now","now"],["Brands I've worked with","work"],["Proof in Bloom","proof"],["Speaking and writing","speaking"],["Volunteer work","volunteer"],["Contact","contact"]].map(([t,id])=>({t,k:"Section",go:()=>document.getElementById(id).scrollIntoView()}))];
+...[["Growth journey","journey"],["What I'm building now","now"],["Brands I've worked with","work"],["Proof in Bloom","proof"],["Speaking and writing","speaking"],["Volunteer and community work","volunteer"],["Contact","contact"]].map(([t,id])=>({t,k:"Section",go:()=>document.getElementById(id).scrollIntoView()}))];
 const pal=document.getElementById("pal"),q=document.getElementById("q"),res=document.getElementById("res");let hits=[],sel=0;
 const render=()=>{const v=q.value.trim().toLowerCase();hits=items.filter(x=>!v||(x.t+" "+x.k).toLowerCase().includes(v)).slice(0,12);sel=Math.min(sel,Math.max(hits.length-1,0));
 res.innerHTML=hits.length?hits.map((h,i)=>`<li><button data-i="${i}" class="${i===sel?"on":""}">${esc(h.t)}<span>${esc(h.k)}</span></button></li>`).join(""):'<li class="note" style="padding:12px">Nothing found. Try "Bravo", "Dove" or "CEU".</li>'};
